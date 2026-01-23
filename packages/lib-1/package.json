@@ -1,0 +1,19 @@
+{
+    "name": "@thdk/lib-1",
+    "scripts": {
+        "build": "tsc --build tsconfig.json",
+        "typecheck": "tsc --emitDeclarationOnly -p tsconfig.json"
+    },
+    "main": "./dist/index.js",
+    "type": "module",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "require": "./dist/index.js"
+        } 
+    },
+    "devDependencies": {
+        "@thdk/typescript-config-node": "workspace:^"
+    }
+}

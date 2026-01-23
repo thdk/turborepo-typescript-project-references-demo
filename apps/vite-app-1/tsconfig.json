@@ -1,7 +1,4 @@
 {
-  "compilerOptions": {
-    "composite": true
-  },
   "files": [],
   "references": [
     {
@@ -9,6 +6,9 @@
     },
     {
       "path": "./tsconfig.test.json"
+    },
+    {
+      "path": "../../packages/lib-1"
     }
   ]
 }

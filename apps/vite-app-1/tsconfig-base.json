@@ -1,3 +1,6 @@
 {
-  "extends": "@thdk/typescript-config-vite-react"
+  "extends": "@thdk/typescript-config-vite-react",
+  "compilerOptions": {
+    "listFiles": false
+  }
 }

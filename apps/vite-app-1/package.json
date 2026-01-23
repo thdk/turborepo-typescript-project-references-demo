@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
-    "typecheck": "tsc --build --emitDeclarationOnly",
+    "dev": "vite dev",
+    "typecheck": "tsc --build --emitDeclarationOnly --verbose",
     "test": "vitest --watch false",
     "format": "prettier . --write"
   },
@@ -15,6 +16,8 @@
   "devDependencies": {
     "@thdk/typescript-config-vite-react": "workspace:^",
     "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
     "prettier": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:",
@@ -22,6 +25,7 @@
   },
   "dependencies": {
     "react": "catalog:",
-    "react-dom": "catalog:"
+    "react-dom": "catalog:",
+    "@thdk/lib-1": "workspace:^"
   }
 }
